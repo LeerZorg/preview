@@ -1,0 +1,1155 @@
+/***************************************
+*
+*___TRIPLEPRO CUSTOM_______________
+*
+*		Leerzorg
+*		www.leerzorg.com
+*
+***************************************/
+
+html {
+  --button-color1: #cb559a;
+  --button-color2: #ffffff;
+  --menu-bg-color: #ffffff;
+  --padding-LR: 0 5vw;
+  --padding-L: 0 5vw 0 5vw;
+  --padding-R: 0 5vw 0 5vw;
+}
+
+html body[data-responsive] #hoofd > .text {
+  padding: 0;
+}
+
+.hidden-sm {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  html {
+    --padding-LR: 0 10vw;
+    --padding-L: 0 0 0 10vw;
+    --padding-R: 0 10vw 0 0;
+  }
+}
+
+@media (min-width: 1365px) {
+  html {
+    --padding-LR: 0 15vw;
+    --padding-L: 0 0 0 15vw;
+    --padding-R: 0 15vw 0 0;
+  }
+
+  .hidden-sm {
+    display: block;
+  }
+
+  .hidden-lg {
+    display: none;
+  }
+}
+
+body {
+  font-size: 15px;
+  font-family: "Raleway", sans-serif;
+  line-height: 1.67;
+}
+
+html body #hoofd > .element:nth-child(1) {
+  grid-area: banner;
+  background-color: #efefef;
+}
+
+html body #hoofd > .element:nth-child(2) {
+  grid-area: logo;
+}
+
+html body #hoofd > .element:nth-child(3) {
+  grid-area: menu;
+  height: 115px;
+}
+
+html body #hoofd > .element:nth-child(4) {
+  grid-area: headimg;
+}
+
+html body #hoofd > .element:nth-child(5) {
+  grid-area: usps;
+  padding: var(--padding-LR);
+  background-color: #efefef;
+}
+
+html body #hoofd > .element:nth-child(6) {
+  grid-area: cont1;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(7) {
+  grid-area: cont2;
+  padding: var(--padding-LR);
+  text-align: center;
+}
+
+html body #hoofd > .element:nth-child(8) {
+  grid-area: cont3;
+  text-align: center;
+}
+
+html body #hoofd > .element:nth-child(9) {
+  grid-area: cont4;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(10) {
+  grid-area: cont5;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(11) {
+  grid-area: cont6;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(12) {
+  grid-area: cont7;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(13) {
+  grid-area: cont8;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(14) {
+  grid-area: cont9;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(15) {
+  grid-area: cont10;
+}
+
+html body #hoofd > .element:nth-child(16) {
+  grid-area: cont11;
+  padding: var(--padding-LR);
+}
+
+html body #hoofd > .element:nth-child(17) {
+  grid-area: footer;
+  padding: var(--padding-LR);
+  background-color: #d8d8d8;
+  margin-top: 80px;
+}
+
+html body #hoofd > .element:nth-child(18) {
+  grid-area: gegevens;
+  padding: var(--padding-LR);
+  background-color: #ec6625;
+  height: 34px !important;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+html body #hoofd > .element:nth-child(19) {
+  grid-area: button;
+  padding: var(--padding-LR);
+  text-align: center;
+}
+
+/* ======================== Reset column padding ======================*/
+
+@media (min-width: 992px) {
+  html body #hoofd > .element:nth-child(9),
+  html body #hoofd > .element:nth-child(13) {
+    padding: var(--padding-L);
+    padding-right: 20px;
+  }
+
+  html body #hoofd > .element:nth-child(10),
+  html body #hoofd > .element:nth-child(14) {
+    padding: var(--padding-R);
+    padding-left: 20px;
+  }
+}
+
+html body #hoofd {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  /* @formatter:off */
+  grid-template-areas:
+    "gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens"
+    "menu menu menu logo logo logo logo logo logo banner banner banner"
+    "headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg"
+    "usps usps usps usps usps usps usps usps usps usps usps usps"
+    "cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1"
+    "cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2"
+    "cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3"
+    "cont4 cont4 cont4 cont4 cont4 cont4 cont4 cont4 cont4 cont4 cont4 cont4"
+    "cont5 cont5 cont5 cont5 cont5 cont5 cont5 cont5 cont5 cont5 cont5 cont5"
+    "button button button button button button button button button button button button"
+    "cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6"
+    "cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7"
+    "cont8 cont8 cont8 cont8 cont8 cont8 cont8 cont8 cont8 cont8 cont8 cont8"
+    "cont9 cont9 cont9 cont9 cont9 cont9 cont9 cont9 cont9 cont9 cont9 cont9"
+    "cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10"
+    "cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11"
+    "footer footer footer footer footer footer footer footer footer footer footer footer";
+  /* @formatter:on */
+}
+
+@media (min-width: 992px) {
+  html body #hoofd {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    /* @formatter:off */
+    grid-template-areas:
+      "gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens"
+      "menu menu menu logo logo logo logo logo logo banner banner banner"
+      "headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg"
+      "usps usps usps usps usps usps usps usps usps usps usps usps"
+      "cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1"
+      "cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2"
+      "cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3"
+      "cont4 cont4 cont4 cont4 cont4 cont4 cont5 cont5 cont5 cont5 cont5 cont5"
+      "button button button button button button button button button button button button"
+      "cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6"
+      "cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7"
+      "cont8 cont8 cont8 cont8 cont8 cont8 cont9 cont9 cont9 cont9 cont9 cont9"
+      "cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10"
+      "cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11"
+      "footer footer footer footer footer footer footer footer footer footer footer footer";
+    /* @formatter:on */
+  }
+}
+
+@media (min-width: 1365px) {
+  html body #hoofd {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    /* @formatter:off */
+    grid-template-areas:
+      "gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens gegevens"
+      "banner banner banner banner banner banner banner banner banner banner banner banner"
+      "logo logo logo logo menu menu menu menu menu menu menu menu"
+      "headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg headimg"
+      "usps usps usps usps usps usps usps usps usps usps usps usps"
+      "cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1 cont1"
+      "cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2 cont2"
+      "cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3 cont3"
+      "cont4 cont4 cont4 cont4 cont4 cont4 cont5 cont5 cont5 cont5 cont5 cont5"
+      "button button button button button button button button button button button button"
+      "cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6 cont6"
+      "cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7 cont7"
+      "cont8 cont8 cont8 cont8 cont8 cont8 cont9 cont9 cont9 cont9 cont9 cont9"
+      "cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10 cont10"
+      "cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11 cont11"
+      "footer footer footer footer footer footer footer footer footer footer footer footer";
+    /* @formatter:on */
+  }
+}
+
+html body #hoofd>.element:nth-child(1),
+html body #hoofd>.element:nth-child(2),
+/* logo */
+html body #hoofd>.element:nth-child(3)
+
+/* menu */ {
+  display: flex;
+  position: sticky !important;
+  position: -webkit-sticky !important;
+  top: 0 !important;
+  background-color: var(--menu-bg-color);
+  z-index: 201;
+  justify-content: center;
+  align-items: center;
+}
+
+html body #hoofd>.element:nth-child(3)
+
+/* menu */ {
+  justify-content: flex-start;
+  padding: var(--padding-L);
+}
+
+@media (min-width: 1365px) {
+  html body #hoofd>.element:nth-child(1)
+
+    /* banner */ {
+    display: none;
+  }
+
+  html body #hoofd>.element:nth-child(2)
+
+    /* logo */ {
+    justify-content: flex-start;
+    padding: var(--padding-L);
+  }
+
+  html body #hoofd>.element:nth-child(3)
+
+    /* menu */ {
+    justify-content: flex-end;
+    padding: var(--padding-R);
+  }
+
+  html body #hoofd > .element:nth-child(18) {
+    display: flex;
+  }
+}
+
+.element.menu ul.responsive a {
+  padding: 0.7em 1.7em 0 !important;
+  height: 3em;
+  color: #000000;
+}
+
+.element.menu ul.responsive li.active {
+  font-weight: 600;
+}
+
+/* Onderstaand gedeelte uitcommentariëren voor menu in statische kleur */
+/*=====================================================================*/
+
+html body #hoofd > .element:nth-child(1),
+html body #hoofd > .element:nth-child(2),
+html body #hoofd > .element:nth-child(3) {
+  background-color: rgba(0, 0, 0, 0);
+  transition: background-color 0.5s ease;
+}
+
+.element.menu ul.responsive a {
+  color: #000000;
+}
+
+.chmenu {
+  background-color: var(--menu-bg-color) !important;
+}
+
+.chmenu a {
+  color: #ffffff !important;
+}
+
+/*=====================================================================*/
+.fa.fa-linkedin {
+  font-size: 21px;
+}
+
+.gegevens {
+  margin: 6px;
+}
+
+.socials {
+  margin-top: 16px;
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+.nieuwsbrief {
+  justify-content: center;
+  display: flex;
+}
+
+.nieuwsmidden {
+  display: grid;
+  align-content: center;
+}
+
+.nieuwsbrief-block {
+  position: relative;
+}
+
+.trainings-formulier a {
+  color: #e86c30;
+}
+
+.trainings-formulier a:hover {
+  color: #eb7ca3;
+}
+
+p a {
+  color: #e86c30;
+}
+
+p a:hover {
+  color: #eb7ca3;
+}
+
+h1 {
+  font-weight: 200;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.bgimage {
+  background-position: center;
+  background-size: cover;
+  line-height: 1.6;
+  display: flex;
+  flex-wrap: wrap;
+  padding: var(--padding-LR);
+}
+
+@media (min-width: 1365px) {
+  .bgimage {
+    height: 35vw;
+  }
+}
+
+.overlay {
+  background-color: #ffffff29;
+  position: absolute;
+  width: 100%;
+  left: 0;
+}
+
+.headtext {
+  padding: 50px 10px;
+  font-weight: 300;
+  max-width: 500px;
+  font-size: 31px;
+  color: #fff;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+.pageheader {
+  flex-direction: column;
+  height: 40vw;
+  min-height: 550px;
+  margin-top: -75px;
+  justify-content: center;
+}
+
+.banner {
+  align-items: center;
+}
+
+.parallax {
+  background-position: center center !important;
+  background-size: cover !important;
+  height: 379px;
+  padding: var(--padding-LR);
+}
+
+.klantenvertellen {
+  height: 423px;
+}
+
+a.button {
+  font-size: 15px;
+  background-color: var(--button-color1);
+  border: 1px solid var(--button-color1);
+  color: var(--button-color2);
+  border-radius: 33px;
+  height: 60px;
+  font-weight: 600;
+  margin: 20px 0;
+  display: inline;
+}
+
+a.button:hover {
+  background-color: var(--button-color2);
+  color: var(--button-color1);
+}
+
+.button.block-button {
+  background-color: transparent;
+  border-color: #ffffff;
+}
+
+.button.block-button:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+.button-invert {
+  background-color: #8ec045;
+  padding: 10px 30px 10px 30px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-left: 100px;
+}
+
+.button-invert:hover {
+  background-color: #ffffff;
+  color: #8ec045;
+}
+
+.inschrijventraining {
+  margin-left: 0;
+  border: 1px solid #8ec045;
+  padding: 9px 20px 7px 20px;
+}
+
+.block {
+  display: none;
+}
+
+.floatLeft {
+  float: left;
+}
+
+@media (min-width: 997px) {
+  .block {
+    display: block;
+  }
+}
+
+.module.carrousel {
+  margin: 50px auto;
+  max-width: 900px;
+}
+
+.module.carrousel .visible figure img {
+  margin-right: 3em;
+}
+
+#logo p {
+  margin: 0;
+  padding: 10px 0;
+}
+
+.logo {
+  max-width: 160px;
+  display: block;
+}
+
+/* ========================= Menu styling =============================*/
+
+html body .element.menu label {
+  color: #eb7ca3;
+}
+
+.element.menu ul.responsive li a:hover {
+  color: #eb7ca3;
+}
+
+.header-icon span.fa {
+  padding-left: 10px;
+  font-size: 1.5em;
+  color: #ffffff !important;
+}
+
+html body .element.menu input:checked ~ ul.responsive,
+html body .element.menu ul.responsive input:checked ~ ul {
+  display: block;
+  position: absolute;
+  background-color: var(--menu-bg-color);
+  top: 100%;
+  min-width: 50vw;
+}
+
+html body #hoofd > .element.menu ul.responsive ul {
+  position: relative;
+}
+
+@media (min-width: 1365px) {
+  html body #hoofd > .element.menu ul.responsive ul {
+    position: absolute;
+    background-color: var(--menu-bg-color);
+    border-radius: 0;
+  }
+}
+
+.gridheader {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  align-items: center;
+  justify-content: space-between;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1366px) {
+  .gridheader {
+    grid-template-columns: 1fr 500px;
+  }
+}
+
+.inschrijfformulier {
+  align-self: end;
+  background-color: #ffffff;
+  border-radius: 10px 10px 0 0;
+  padding: 10px 40px;
+  max-width: 400px;
+}
+
+.dieptepaginaformulier {
+  align-self: center;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.inschrijfformulier_title {
+  font-size: 21px;
+  font-weight: 200;
+}
+
+.inschrijfformulier hr {
+  border-top: 1px solid #bebcbc;
+  margin-bottom: 22px;
+}
+
+.inschrijfformulier .button {
+  width: 100%;
+  display: block;
+  padding: 17px 20px 20px;
+  max-width: 360px;
+}
+
+/* ========================= Footer styling ===========================*/
+
+#footer {
+  color: #000000;
+  font-weight: 200;
+  display: flex;
+  flex-flow: row wrap;
+  margin: 3em auto 4em;
+}
+
+#footer > div {
+  flex-basis: 24%;
+  min-width: 285px;
+  padding-right: 20px;
+}
+
+#footer > div:last-child {
+  padding-right: 0;
+}
+
+#footer > div a {
+  color: #000000;
+  text-decoration: none;
+}
+
+#footer > div a:hover {
+  color: #e86c30;
+  text-decoration: none;
+}
+
+#footer span.fa {
+  display: inline-block;
+  color: #000000;
+  font-size: 1.5em;
+}
+
+#footer span.fa:hover {
+  color: #e86c30;
+}
+
+/* ===== Hamburger Menu styling ===== */
+
+html body .element.menu label {
+  height: 60px;
+}
+
+html body .element.menu label .navicon::after {
+  top: -6px;
+}
+
+html body .element.menu label .navicon::before {
+  top: 6px;
+}
+
+/* ========================= USPS styling ===========================*/
+
+ul.usps {
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+  flex-flow: column wrap;
+}
+
+ul.usps li {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0;
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: scroll-horizontal 20s ease-out infinite alternate;
+}
+
+.vierkant {
+  width: 14px;
+  height: 14px;
+}
+
+.vierkant {
+  margin-right: 20px;
+}
+
+.vierkantGroen {
+  transform: rotate(9deg);
+}
+
+.vierkantOranje {
+  transform: rotate(33deg);
+}
+
+.vierkantGeel {
+  transform: rotate(61deg);
+}
+
+.vierkantRoze {
+  transform: rotate(72deg);
+}
+
+.vierkantBlue {
+  transform: rotate(104deg);
+}
+
+@media (min-width: 1365px) {
+  ul.usps {
+    justify-content: center;
+    flex-flow: row;
+  }
+
+  ul.usps li {
+    width: auto;
+    animation: none;
+  }
+}
+
+@media (min-width: 1600px) {
+  ul.usps {
+    justify-content: space-between;
+  }
+}
+
+@keyframes scroll-horizontal {
+  0%,
+  20% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
+  }
+
+  25%,
+  45% {
+    -webkit-transform: translateX(-100%);
+    transform: translateX(-100%);
+  }
+
+  50%,
+  70% {
+    -webkit-transform: translateX(-200%);
+    transform: translateX(-200%);
+  }
+
+  75%,
+  100% {
+    -webkit-transform: translateX(-300%);
+    transform: translateX(-300%);
+  }
+}
+
+/* slider code */
+
+.reviewslider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+  min-height: 300px;
+  height: 100%;
+}
+
+.reviewslider *::selection {
+  background: transparent;
+}
+
+.reviewslider .slide {
+  max-width: 80%;
+  display: none;
+  text-align: center;
+  animation-name: fade;
+  animation-duration: 1s;
+}
+
+.reviewslider .slide:nth-child(1) {
+  display: block;
+}
+
+.reviewslider .prev {
+  position: absolute;
+  padding: 20px;
+  cursor: pointer;
+  top: 58%;
+  left: -1%;
+  transform: translate(0%, -50%);
+}
+
+.reviewslider .next {
+  position: absolute;
+  padding: 20px;
+  cursor: pointer;
+  top: 58%;
+  right: -1%;
+  transform: translate(0%, -50%);
+}
+
+.reviewtekst {
+  font-weight: 200;
+}
+
+.dots {
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+}
+
+.dots .dot {
+  cursor: pointer;
+  height: 13px;
+  width: 13px;
+  margin: 0 10px;
+  background-color: #bbbbbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.dots .active,
+.dots .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.dots .fade {
+  animation-name: fade;
+  animation-duration: 1s;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0.4;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ======================== COLORS ======================*/
+.green {
+  background-color: #8ec045;
+}
+
+.orange {
+  background-color: #e86c30;
+}
+
+.yellow {
+  background-color: #eed536;
+}
+
+.pink {
+  background-color: #eb7ca3;
+}
+
+.roze {
+  color: #eb7ca3;
+}
+
+.blue {
+  background-color: #9cb8da;
+}
+
+.white {
+  color: #ffffff;
+}
+
+/* ======================== UITLIJNING ======================*/
+
+.left {
+  text-align: left;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+.fullwidth {
+  width: 100%;
+}
+
+/* ========================= MOBIEL ===========================*/
+.socials {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.overlay {
+  height: 100%;
+}
+
+a.button {
+  padding: 20px 20px;
+}
+
+#snelcontact .tel,
+#snelcontact .mail {
+  display: none;
+}
+
+.reviewslider {
+  bottom: 7%;
+}
+
+.tabellen {
+  width: 100%;
+}
+
+.hoogte {
+  min-height: 480px;
+}
+
+.overlay {
+  min-height: 480px;
+}
+
+.overlayH {
+  min-height: 480px;
+}
+
+/* ========================= TABLET ===========================*/
+@media (min-width: 992px) {
+  .socials {
+    margin-right: 10px;
+    margin-left: 0;
+  }
+
+  .overlay {
+    min-height: 400px;
+  }
+
+  .overlayH {
+    min-height: 300px;
+  }
+
+  .hoogte {
+    min-height: 300px;
+  }
+
+  a.button {
+    padding: 20px 16px;
+  }
+
+  #snelcontact .tel,
+  #snelcontact .mail {
+    display: block;
+  }
+
+  #snelcontact .tel {
+    margin-right: 50px;
+  }
+
+  #snelcontact .mail {
+    margin-right: 100px;
+  }
+
+  #snelcontact .btncontainer {
+    margin: 0 -5vw;
+  }
+
+  .reviewtekst {
+    font-size: 17px;
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+
+  .reviewslider {
+    bottom: 3%;
+  }
+}
+
+/* ========================= DESKTOP ===========================*/
+@media (min-width: 1365px) {
+  .socials {
+    margin-right: 10px;
+    margin-left: 0;
+  }
+
+  .overlay {
+    min-height: 550px;
+  }
+
+  .overlayH {
+    min-height: 391px;
+  }
+
+  .vierkant {
+    margin-left: 2.5vw;
+    margin-right: 2.5vw;
+  }
+
+  a.button {
+    padding: 20px 76px;
+  }
+
+  .merken-tekst {
+    padding: 0 300px;
+  }
+
+  .hoogte {
+    min-height: 391px;
+  }
+
+  .reviewtekst {
+    font-size: 21px;
+    margin-top: 50px;
+    padding: 0 80px;
+  }
+
+  .reviewslider {
+    bottom: 8%;
+  }
+}
+
+@media (min-width: 1600px) {
+  .vierkant {
+    margin-left: 2.8vw;
+    margin-right: 2.8vw;
+  }
+}
+
+.gridblock {
+  width: 100%;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+  grid-row-gap: 20px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 992px) {
+  .gridblock {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1400px) {
+  .gridblock {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.gridblock > div {
+  display: grid;
+  height: 365px;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.block-tekst h3 {
+  font-weight: 300;
+  font-size: 2em;
+  height: 3em;
+  font-family: "Raleway", sans-serif;
+}
+
+.gridblock > div:nth-child(1) {
+  background-color: #9cb8da;
+}
+
+.gridblock > div:nth-child(2) {
+  background-color: #eed536;
+}
+
+.gridblock > div:nth-child(3) {
+  background-color: #eb7ca3;
+}
+
+.gridblock > div:nth-child(4) {
+  background-color: #93c04e;
+}
+
+.gridblock > div:nth-child(5) {
+  background-color: #e86c30;
+}
+
+.gridblock > div:nth-child(6) {
+  background-color: #809379;
+}
+
+a.button.block-button {
+  padding: 15px;
+  width: 100%;
+  line-height: 1.9;
+  display: block;
+  align-self: end;
+}
+
+.introtekst {
+  max-width: 800px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+@media (min-width: 1800px) {
+  .block-tekst h3 {
+    font-weight: 300;
+    font-size: 1.2em;
+    height: 3em;
+    font-family: "Raleway", sans-serif;
+  }
+  .gridblock {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.center {
+  height: unset;
+  position: relative;
+}
+
+@media (max-width: 500px) {
+  a.button {
+    font-size: 13px;
+    padding: 13px 13px;
+  }
+
+  .button-invert {
+    padding: 10px 30px 10px 24px;
+  }
+
+  .socials {
+    margin-left: 0px;
+    margin-right: 0;
+  }
+}
+#lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+.element.menu input:focus-visible + label {
+  outline: 2px solid #cb559a;
+}
+.module.carrousel .visible {
+  min-width: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reviewslider .slide,
+  .visible figure.animate {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,1917 @@
+html body .element.menu {
+  line-height: 1.5;
+}
+html body .element.menu ul {
+  margin: 0;
+  padding: 0;
+}
+html body .element.menu ul,
+html body .element.menu ul li {
+  list-style: none;
+}
+html body .element.menu ul li {
+  height: inherit;
+}
+html body .element.menu ul li a {
+  display: block;
+  white-space: nowrap;
+  z-index: 1;
+}
+.element.menu ul.responsive li {
+  position: relative;
+}
+.element.menu ul.responsive li a {
+  text-align: left;
+  padding: 0.7em;
+}
+.element.menu input {
+  opacity: 0;
+  position: absolute;
+}
+.element.menu ul.responsive input:checked ~ ul {
+  display: inline-block;
+}
+@media (min-width: 1365px) {
+  .element.menu label {
+    opacity: 0;
+    position: absolute;
+  }
+  .element.menu input[type="checkbox"]:focus-visible ~ a {
+    outline: 0.2em dashed hsl(0, 0%, 30%);
+  }
+  .element.menu ul.responsive > li {
+    display: inline-block;
+  }
+  .element.menu ul.responsive li:hover > ul {
+    display: block;
+  }
+  .element.menu ul.responsive ul {
+    display: none;
+    position: absolute;
+    border-radius: 0 0 0.25em 0.25em;
+  }
+  .element.menu ul.responsive ul li a {
+    float: left;
+    min-width: 10rem;
+    width: 100%;
+  }
+  .element.menu ul.responsive ul li:after {
+    content: "";
+    display: table;
+    clear: left;
+  }
+  .element.menu ul.responsive ul li:last-child:hover {
+    border-radius: inherit;
+  }
+  .element.menu ul.responsive ul ul {
+    border-radius: 0 0 0.25em 0;
+  }
+  .element.menu ul.responsive ul li:hover > ul {
+    display: inline-block;
+  }
+}
+@media (max-width: 1364px) {
+  .element.menu {
+    height: 50px;
+    background-color: #fff;
+  }
+  .element.menu ul.responsive {
+    display: none;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-color: hsla(0, 0%, 0%, 0.2) transparent;
+    scrollbar-width: thin;
+    max-height: 80vh;
+    width: 95vw;
+    position: absolute;
+    left: 0;
+  }
+  .element.menu ul.responsive::-webkit-scrollbar {
+    width: 0.6rem;
+  }
+  .element.menu ul.responsive::-webkit-scrollbar-thumb {
+    background-color: hsla(0, 0%, 0%, 0.2);
+  }
+  .element.menu ul.responsive a {
+    width: auto;
+  }
+  .element.menu ul.responsive label {
+    display: inline-block;
+  }
+  .element.menu ul.responsive li {
+    display: block;
+  }
+  .element.menu input:checked ~ ul.responsive,
+  .element.menu ul.responsive input:checked ~ ul {
+    display: block;
+    animation: slidedown 750ms ease-in;
+  }
+  @keyframes slidedown {
+    from {
+      overflow: hidden;
+      max-height: 1px;
+    }
+    to {
+      overflow: visible;
+      max-height: 100em;
+    }
+  }
+  .element.menu ul.responsive ul {
+    display: none;
+    position: relative;
+    padding-left: 1rem;
+  }
+  .element.menu label.bar_label {
+    color: #353942;
+    width: 3em;
+    height: 100%;
+    min-height: 50px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    user-select: none;
+  }
+  .element.menu label.bar_label .navicon,
+  .element.menu label.bar_label .navicon:after,
+  .element.menu label.bar_label .navicon:before {
+    display: inline-block;
+    height: 2px;
+    width: 2em;
+    margin: 0 auto;
+    background: currentColor;
+  }
+  .element.menu label.bar_label .navicon {
+    position: relative;
+    transition: background 0.2s ease-out;
+  }
+  .element.menu label.bar_label .navicon:after,
+  .element.menu label.bar_label .navicon:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    transition: all 0.2s ease-out;
+  }
+  .element.menu label.bar_label .navicon:after {
+    top: -0.5em;
+  }
+  .element.menu label.bar_label .navicon:before {
+    top: 0.5em;
+  }
+  .element.menu input.bar_input:checked ~ label .navicon {
+    background: transparent;
+  }
+  .element.menu input.bar_input:checked ~ label .navicon:before {
+    transform: rotate(-45deg);
+  }
+  .element.menu input.bar_input:checked ~ label .navicon:after {
+    transform: rotate(45deg);
+  }
+  .element.menu input.bar_input:checked ~ label .navicon:before,
+  .element.menu input.bar_input:checked ~ label .navicon:after {
+    top: 0;
+  }
+  .element.menu ul.responsive label {
+    color: rgba(255, 255, 255, 0.5);
+    transition: all 200ms;
+    font-size: 0.8em;
+    width: 3em;
+    height: 3em;
+    padding: 0;
+    position: absolute;
+    top: 0.5rem;
+    right: 1rem;
+    cursor: pointer;
+    z-index: 10;
+  }
+  .element.menu ul.responsive li label:after {
+    transform: rotate(90deg);
+  }
+  .element.menu ul.responsive li input:checked ~ label:after {
+    transform: rotate(0deg);
+  }
+  .element.menu ul.responsive li label:after,
+  .element.menu ul.responsive li label:before {
+    content: "";
+    font-size: inherit;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    display: inline-block;
+    height: 2px;
+    width: 100%;
+    margin: auto;
+    background: currentColor;
+    transition: all 0.2s ease-out;
+  }
+}
+@media (max-width: 1364px) {
+  html body[data-responsive] #hoofd > .element.menu.bottom {
+    position: fixed !important;
+    top: auto;
+    right: auto;
+    bottom: 0;
+    left: 0;
+  }
+  .element.menu.bottom ul.responsive {
+    bottom: 100%;
+  }
+}
+body .module *,
+body[data-boxsizing="content_box"] .module * {
+  box-sizing: border-box;
+}
+.module ul,
+.module li {
+  list-style: none !important;
+  list-style-image: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7) !important;
+}
+.module ul li:after,
+.module ul li:before {
+  content: "" !important;
+  display: none !important;
+}
+.module img {
+  display: block;
+  margin: 0 auto;
+}
+.module img.width,
+[data-responsive] .module img.width,
+.module img.square,
+[data-responsive] .module img.square,
+.module img.portrait,
+[data-responsive] .module img.portrait {
+  max-width: 100%;
+  max-height: none;
+}
+.module img.height,
+[data-responsive] .module img.height,
+.module img.landscape,
+[data-responsive] .module img.landscape {
+  max-width: none;
+  max-height: 100%;
+}
+.module [data-show="false"] {
+  display: none;
+}
+.module.page nav,
+.module.pageview nav {
+  width: 100%;
+  display: grid;
+  grid-gap: 0;
+  grid-template-columns: 7.5em auto 7.5em repeat(3, 3em);
+  grid-template-areas: "title title title previous next return";
+}
+@media (max-width: 768px) {
+  .module.page nav,
+  .module.pageview nav {
+    grid-template-columns: auto repeat(3, 3em);
+    grid-template-areas: " . previous next return" "title title title title";
+  }
+}
+.module.overview nav {
+  display: grid;
+  grid-gap: 0;
+  grid-template-columns: auto 2em 20em 2em 2em;
+  grid-template-areas: ". start numbers previous next";
+}
+.module.overview nav .numbers {
+  text-align: right;
+  padding-right: 1em;
+}
+.module.overview nav .dots,
+.module.overview nav .number {
+  font-size: 1.5em;
+  text-align: center;
+  display: inline-block;
+  width: 1em;
+  margin-top: 0.15em;
+  margin-right: 0.5em;
+  line-height: 1.25em;
+  vertical-align: top;
+}
+.module.overview nav .number.active {
+  font-size: 2em;
+}
+.module.overview nav .dots {
+  width: 1.5em;
+}
+.module.overview nav a.fa {
+  font-size: 2em;
+}
+.module nav a {
+  color: currentColor;
+  text-align: center;
+  width: 100%;
+}
+.module.page nav a.fa,
+.module.pageview nav a.fa {
+  margin-top: 0.25em;
+  font-size: 2em;
+}
+.module.page nav .title h2,
+.module.pageview nav .title h2 {
+  margin: 0;
+}
+.module.page nav .title,
+.module.pageview nav .title {
+  grid-area: title;
+}
+.module.page nav .return,
+.module.pageview nav .return {
+  grid-area: return;
+}
+.module nav .previous {
+  grid-area: previous;
+}
+.module nav .next {
+  grid-area: next;
+}
+.module.overview nav .start {
+  grid-area: start;
+}
+.module.overview nav .numbers {
+  grid-area: numbers;
+}
+.module .images {
+  height: auto;
+  user-select: none;
+}
+.module .images .main {
+  position: relative;
+}
+.module .images .main[data-navigation]:before {
+  font: normal normal normal 20px/1 FontAwesome;
+  text-rendering: auto;
+  position: absolute;
+  width: 25%;
+  height: 100%;
+  padding-top: 3em;
+  cursor: pointer;
+}
+.module .images .main[data-navigation="left"]:before {
+  content: "\f053";
+  text-align: left;
+  left: 0;
+  padding-left: 1em;
+  background-image: linear-gradient(90deg, hsl(0 100% 100% / 0.25), transparent);
+}
+.module .images .main[data-navigation="right"]:before {
+  content: "\f054";
+  text-align: right;
+  right: 0;
+  padding-right: 1em;
+  background-image: linear-gradient(270deg, hsl(0 100% 100% / 0.25), transparent);
+}
+.module .images img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+.module .images .main img {
+  max-height: 40em;
+}
+.module .images .remark {
+  text-align: right;
+  font-size: 0.8em;
+  font-style: italic;
+}
+.module .images .visible img {
+  max-height: 100%;
+}
+.module .images .visible {
+  overflow: hidden;
+  position: relative;
+  height: 5em;
+  line-height: 4.8em;
+  margin-bottom: 1em;
+  margin-top: 0.35em;
+  text-align: center;
+}
+.module .images .visible figure {
+  width: auto;
+  height: inherit;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  white-space: nowrap;
+}
+.module .images .visible figure.animate {
+  transition: 0.7s;
+}
+.module .images .visible figure img {
+  display: inline-block;
+  height: 90%;
+  margin-right: 0.5em;
+  vertical-align: middle;
+  cursor: pointer;
+}
+.module .images .visible figure img:hover,
+.module .images .visible figure img.active {
+  transform: scale(1.1);
+}
+.navigation {
+  text-align: center;
+  font-size: 2em;
+  user-select: none;
+}
+.navigation .left:before,
+.navigation .right:before {
+  font-family: "Material Symbols Outlined", sans-serif;
+  font-size: 1.5em;
+  margin: 0 0.05em;
+  cursor: pointer;
+}
+.navigation .left:before {
+  content: "\eaa7";
+}
+.navigation .right:before {
+  content: "\eaaa";
+}
+.visible[data-navigation]:before {
+  font: normal normal normal 20px/1 FontAwesome;
+  text-rendering: auto;
+  position: absolute;
+  width: 5em;
+  height: 100%;
+  padding-top: 3em;
+  cursor: pointer;
+  z-index: 2;
+}
+.visible[data-navigation="left"]:before {
+  content: "\f053";
+  text-align: left;
+  left: 0;
+  padding-left: 1em;
+  background-image: linear-gradient(90deg, hsl(0 100% 100% / 0.25), transparent);
+}
+.visible[data-navigation="right"]:before {
+  content: "\f054";
+  text-align: right;
+  right: 0;
+  padding-right: 1em;
+  background-image: linear-gradient(270deg, hsl(0 100% 100% / 0.25), transparent);
+}
+.module.carrousel {
+  margin: 1em 0;
+  height: 10em;
+  position: relative;
+}
+.module.carrousel .controls {
+  display: none;
+}
+.module.carrousel[data-speed] .controls {
+  display: block;
+}
+.module.carrousel .controls {
+  height: 2em;
+  line-height: 1.5em;
+  position: absolute;
+  top: -2em;
+  left: 0.05em;
+}
+.module.carrousel .controls > * {
+  font-size: 1.5em;
+  display: inline-block;
+  margin-right: 0.25em;
+  vertical-align: top;
+  opacity: 0.65;
+  cursor: pointer;
+}
+.module.carrousel .controls > *:hover {
+  opacity: 1;
+}
+.module.carrousel .visible {
+  position: relative;
+  height: inherit;
+  min-width: 20em;
+  margin: 0 auto;
+  overflow: hidden;
+  z-index: 1;
+}
+.module.carrousel .visible figure {
+  width: auto;
+  height: inherit;
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+.module.carrousel .visible figure.animate {
+  transition: 0.7s;
+}
+.module.carrousel .visible figure img {
+  height: inherit;
+  max-height: 100%;
+  margin-right: 0.15em;
+  display: inline-block;
+  vertical-align: top;
+  cursor: pointer;
+}
+.module.carrousel .visible figure img:hover {
+  opacity: 0.85;
+}
+.RTZABKGUAGH {
+  display: none !important;
+}
+html {
+  color: #000;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: normal;
+  font-family: arial, "dejavu sans", "liberation sans", freesans, sans-serif;
+  width: 100%;
+  display: block;
+  background: transparent repeat-x center top;
+  line-height: 1.5;
+}
+body {
+  font-size: 1em;
+  height: auto;
+  width: 100%;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+body[data-boxsizing="border_box"] *,
+body[data-boxsizing="border_box"] *:after,
+body[data-boxsizing="border_box"] *:before {
+  box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  display: block;
+  font-weight: bold;
+}
+h1 {
+  font-size: 1.75em;
+  margin: 1em 0 0.25em;
+}
+h2 {
+  font-size: 1.6em;
+  margin: 1em 0 0.25em;
+}
+h3 {
+  font-size: 1.45em;
+  margin: 1em 0 0.25em;
+}
+h4 {
+  font-size: 1.3em;
+  margin: 1em 0 0;
+}
+h5 {
+  font-size: 1.15em;
+  margin: 1em 0 0;
+}
+h6 {
+  font-size: 1em;
+  margin: 1em 0 0;
+}
+p {
+  margin: 1em 0;
+  padding: 0;
+}
+div {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+a {
+  border: 0;
+  border-collapse: separate;
+  text-decoration: none;
+}
+canvas {
+  user-select: none;
+  margin: 0;
+  padding: 0;
+}
+blockquote {
+  display: block;
+  margin: 1em 0;
+  border: thin blue;
+  padding: 0;
+}
+pre {
+  display: block;
+  white-space: pre;
+  margin: 1em 0;
+  padding: 0;
+}
+q:before {
+  content: open-quote;
+}
+q:after {
+  content: close-quote;
+}
+b,
+strong {
+  font-weight: bold;
+}
+i {
+  font-style: normal;
+}
+cite,
+em,
+var,
+dfn {
+  font-style: italic;
+}
+u,
+ins {
+  text-decoration: underline;
+}
+s,
+strike,
+del {
+  text-decoration: line-through;
+}
+big {
+  font-size: 1.2em;
+}
+small,
+sub,
+sup {
+  font-size: 0.8em;
+}
+sub {
+  vertical-align: sub;
+}
+sup {
+  vertical-align: super;
+}
+abbr {
+  font-variant: normal;
+}
+abbr[title] {
+  border-bottom: dotted 0.1rem;
+}
+iframe {
+  border: 0;
+}
+img {
+  border: 0;
+  width: auto;
+  height: auto;
+  display: inline-block;
+}
+figure {
+  margin: 0;
+}
+hr {
+  display: block;
+  height: 0;
+  border: 0;
+  border-top: 1px solid;
+  margin: 0.5em auto 0.5em auto;
+  color: gray;
+}
+table {
+  width: 100%;
+  display: table;
+  text-indent: 0;
+  border-spacing: 0;
+  border-collapse: collapse;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+caption {
+  display: table-caption;
+  text-align: inherit;
+}
+tr {
+  display: table-row;
+  width: inherit;
+}
+col {
+  display: table-column;
+}
+colgroup {
+  display: table-column-group;
+}
+tbody {
+  display: table-row-group;
+}
+thead {
+  display: table-header-group;
+  vertical-align: middle;
+}
+tfoot {
+  display: table-footer-group;
+  vertical-align: middle;
+}
+td {
+  vertical-align: top;
+  display: table-cell;
+  margin: 0;
+  padding: 0;
+}
+th {
+  display: table-cell;
+  vertical-align: inherit;
+  text-align: inherit;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style-type: disc;
+}
+ol {
+  list-style-type: decimal;
+}
+ul,
+ol {
+  margin: 1em 0;
+  padding: 0 1em;
+  display: block;
+}
+ul ul,
+ol ul {
+  list-style-type: square;
+}
+li {
+  display: list-item;
+  margin: 0;
+  padding: 0;
+}
+html body nav ul,
+html body nav li {
+  position: relative;
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: block;
+  cursor: pointer;
+  z-index: 1;
+}
+area,
+base,
+basefont,
+head,
+meta,
+script,
+style,
+title,
+param,
+noframes {
+  display: none;
+}
+input::-webkit-calendar-picker-indicator {
+  display: none;
+}
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+:focus {
+  outline: 0;
+}
+form {
+  font-size: 10px;
+  width: 100%;
+  box-sizing: border-box !important;
+  padding: 0;
+}
+form * {
+  font-family: inherit;
+  font-size: inherit;
+  box-sizing: border-box !important;
+  text-align: left;
+  outline: 0;
+}
+form p {
+  font-size: 1.5em;
+  font-weight: bold;
+  text-align: left;
+  margin: 1em 0.2em;
+}
+form ul,
+form li {
+  position: relative;
+  list-style: none !important;
+  padding: 0;
+  margin: 1em 0 0.5em;
+}
+form li {
+  margin: 0;
+}
+form li:after,
+form li:before {
+  content: unset !important;
+}
+form .succes {
+  border-top: 1px solid hsla(0, 0%, 0%, 0.2);
+  border-bottom: 1px solid hsla(0, 0%, 0%, 0.2);
+}
+form .succes p {
+  margin: 0.5em 0;
+}
+form .succes h2 {
+  margin: 0.25em 0;
+  color: hsl(30, 100%, 50%);
+}
+form a,
+form label {
+  font-size: 1.2em;
+  color: currentColor;
+  display: inline-block;
+  margin: 0 0.2em;
+  height: 1.8em;
+  line-height: 1.8;
+  vertical-align: middle;
+}
+form label[data-error]:before {
+  content: attr(data-error);
+  color: #8b0000;
+  position: absolute;
+  right: 2em;
+}
+form [type="radio"] label[data-error]:before {
+  top: -0.5em;
+  right: 0.2em;
+}
+form .remove {
+  font-size: 1.6em;
+  color: rgba(0, 0, 0, 0.3);
+  margin: 0;
+  line-height: 1.6em;
+  vertical-align: middle;
+  position: absolute;
+  right: 1em;
+  bottom: 0.25em;
+  display: inline-block;
+  cursor: pointer;
+  z-index: 3;
+}
+form .remove:hover {
+  color: hsl(174, 63%, 40%);
+}
+form input {
+  padding: 0 0.3em;
+}
+form input,
+form select,
+form textarea {
+  color: currentColor;
+  font-size: 1.3em;
+  font-family: inherit;
+  width: 100%;
+  height: 2em;
+  margin: 0 0 0.2em;
+  border: 0;
+  border-bottom: 1px solid hsl(0, 0%, 80%);
+  border-radius: 0;
+  background-color: transparent;
+  box-shadow: 0 1px 0 hsl(0, 0%, 98%);
+  z-index: 2;
+}
+form input.error,
+form select.error,
+form textarea.error {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 30%, 50%);
+}
+form li.error {
+  border-top: 2px dashed hsl(0, 30%, 50%);
+  border-bottom: 2px dashed hsl(0, 30%, 50%);
+  background-color: hsl(0, 30%, 50%, 0.4);
+}
+form select {
+  cursor: pointer;
+  padding: 0 0.2em;
+}
+form option {
+  font-size: 1em;
+}
+form textarea {
+  overflow-y: hidden;
+  padding: 0.5em 0.5em 0;
+  min-height: 5em;
+}
+form input[readonly]:not(.error),
+form input[type="datum"]:not(.error),
+form textarea[readonly]:not(.error) {
+  color: currentColor;
+  border-bottom: 0.1em dotted currentColor;
+  opacity: 0.75;
+}
+form input[type="submit"] {
+  color: rgba(255, 255, 255, 0.9);
+  padding: 0 2em;
+  cursor: pointer;
+  height: 3em;
+  display: inline-block;
+  border-radius: 0.2em;
+  border-width: 0;
+  box-shadow: none;
+  background: linear-gradient(180deg, hsl(222, 11%, 43%) 5%, hsl(222, 11%, 23%));
+}
+form ul.radio,
+form ul.checkbox {
+  display: inline-block;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+form ul.checkbox {
+  width: 100%;
+}
+form ul.radio li {
+  margin-bottom: 1em;
+  display: inline-block;
+}
+form input[type="radio"] + label + label {
+  white-space: nowrap;
+  z-index: 2;
+}
+form input[type="checkbox"] + label + label {
+  display: inline;
+  z-index: 2;
+}
+form input[type="radio"] + label {
+  margin: 0 0.5em 0 1em;
+}
+form input[type="checkbox"] + label {
+  margin: 0 0.5em 0 0;
+}
+form input[type="radio"],
+form input[type="checkbox"] {
+  width: auto;
+  position: absolute;
+  opacity: 0;
+  z-index: 1;
+}
+form input[type="radio"] + label,
+form input[type="checkbox"] + label {
+  font-size: 1em;
+  width: 1.8em;
+  height: 1.8em;
+  position: relative;
+  display: inline-block;
+  padding: 0;
+  cursor: pointer;
+  border: 0.2em solid currentColor;
+  z-index: 2;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+form input[type="radio"] + label {
+  border-radius: 50%;
+}
+form input[type="radio"] + label:before,
+form input[type="checkbox"] + label:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: inherit;
+}
+form input[type="radio"]:checked + label:before,
+form input[type="checkbox"]:checked + label:before {
+  background-color: currentColor;
+}
+input[type="checkbox"]:checked {
+  -webkit-filter: grayscale(100%) invert(100%) brightness(1.5);
+}
+form .color li {
+  width: 100%;
+}
+form .input-group-addon {
+  font-size: 1em;
+  width: 2em;
+  height: 2em;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  bottom: 0.5em;
+  right: 1.5%;
+  line-height: 1;
+  vertical-align: middle;
+  text-align: center;
+  z-index: 2;
+}
+form .input-group-addon i {
+  position: relative;
+  border-radius: 50%;
+  width: inherit;
+  height: inherit;
+  display: inline-block;
+  cursor: pointer;
+}
+form .input-group-addon i:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, red, orange, yellow, green, violet);
+  z-index: -1;
+}
+form ul.deviation i {
+  font-size: 1.6em;
+  color: rgba(0, 0, 0, 0.3);
+  margin: 0;
+  line-height: 1.6em;
+  vertical-align: middle;
+  position: absolute;
+  right: 1em;
+  bottom: 0.25em;
+  display: inline-block;
+  cursor: pointer;
+  z-index: 3;
+}
+form ul.deviation i:hover {
+  color: hsl(174, 63%, 40%);
+}
+form input[type="date"],
+form input[type="datum"] {
+  cursor: pointer;
+}
+form .file {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+form .file:after,
+form .file:before {
+  font: normal normal normal 1.25em/1 FontAwesome;
+  cursor: pointer;
+  pointer-events: none;
+  position: absolute;
+  bottom: 0.75em;
+  z-index: 3;
+}
+form .file:before {
+  right: 3em;
+}
+form .file:before {
+  content: "\f0f6";
+}
+form .file.multiple:before {
+  content: "\f0c5";
+}
+form input[type="file"] {
+  position: relative;
+  text-align: right;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+form input[type="file"] + input {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 0.3em 4em 0.3em 0.5em;
+  cursor: pointer;
+  background-size: 1.4em;
+  background-repeat: no-repeat;
+  background-position: 99% 0.2em;
+  pointer-events: none;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 2;
+}
+::placeholder {
+  color: hsl(0, 0%, 80%);
+  font-size: 0.8em;
+}
+.asterix {
+  font-size: 1.2em;
+  margin-left: 0.2em;
+}
+[required] > label:after,
+[required] > .file label:after,
+[required] > .datum label:after,
+[required] > .checkbox label[for] + label:after {
+  content: " \2731";
+  color: inherit;
+}
+li[type="fold"] label {
+  cursor: pointer;
+}
+li[type="fold"] label[role="checkbox"] {
+  display: none;
+}
+li[type="fold"]:has(:not(input:checked)) {
+  margin: 0;
+}
+li[type="fold"]:has(input:not(:checked)) + .fold-group li {
+  max-height: 0;
+  transition: 0.5s;
+  overflow: hidden;
+}
+li[type="fold"]:has(input:not(:checked)) + .fold-group * {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+li[type="fold"]:has(input:checked) + .fold-group li {
+  max-height: 10em;
+  transition: 1s;
+  overflow: hidden;
+}
+ul.datum li .calendar,
+ul.datum li .calendar[data-align="right"] {
+  position: absolute;
+  top: 0.5em;
+  left: 12em;
+  bottom: auto;
+}
+ul.datum li .calendar[data-align="bottom"] {
+  top: 5.5em;
+  left: 0.5em;
+  bottom: auto;
+}
+ul.datum li .calendar[data-align="top"] {
+  top: auto;
+  left: 0.5em;
+  bottom: 6em;
+}
+@media (max-width: 1365px) {
+  ul.datum li .calendar {
+    top: auto;
+    left: 0.5em;
+    bottom: 6em;
+  }
+}
+.calendar,
+.calendar * {
+  box-sizing: border-box;
+}
+.calendar {
+  color: hsl(0 0 20%);
+  font-size: 10px;
+  width: 26em;
+  height: 25em;
+  display: inline-block;
+  vertical-align: top;
+  z-index: 2147483640;
+}
+.calendar table {
+  background: hsl(190, 0%, 70%);
+  border-radius: 0.2em;
+  border: 0.1em solid hsla(0, 0%, 0%, 0.1);
+  box-shadow: 1px 1px 2px hsla(0, 0%, 0%, 0.2);
+}
+.calendar .header {
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-align: center;
+  display: inline-block;
+}
+.calendar .year .header.bottom:hover,
+.calendar .decade .header.bottom:hover,
+.calendar .century .header.bottom:hover,
+.calendar .month .header.top:hover,
+.calendar .year .header.top:hover,
+.calendar .decade .header.top:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+.calendar td {
+  text-align: center;
+  cursor: default;
+  vertical-align: middle;
+  user-select: none;
+}
+.calendar td {
+  font-size: 1.25em;
+  height: 2.4em;
+  background-color: hsla(0, 0%, 85%, 0.5);
+}
+.calendar .unselected {
+  background-color: hsla(0, 0%, 100%, 0.5);
+}
+.calendar .selected {
+  cursor: pointer;
+  background-color: hsla(0, 0%, 50%, 0.25);
+}
+.calendar .selected:hover,
+.calendar .selected.active {
+  background-color: hsla(0, 0%, 30%, 0.25);
+}
+.calendar .selected.next,
+.calendar .selected.previous {
+  background-color: hsla(45, 100%, 50%, 0.25);
+}
+.calendar .selected.next:hover,
+.calendar .selected.next:active,
+.calendar .selected.previous:hover,
+.calendar .selected.previous:active {
+  background-color: hsla(45, 100%, 30%, 0.25);
+}
+.calendar span.fa {
+  font-size: 2.25em;
+  font-weight: bold;
+  margin: 0 0.3em;
+  cursor: pointer;
+}
+.calendar span.fa:hover {
+  transform: scale(1.2);
+}
+.calendar .month .header.top sup {
+  margin-left: 0.5em;
+  font-size: 0.6em;
+  letter-spacing: 0.05em;
+}
+.calendar .month td.weekend {
+  font-weight: bold;
+  color: hsl(0, 30%, 50%);
+}
+.calendar .month td {
+  width: 2.9em;
+}
+.calendar .month tr:nth-child(8) .fa {
+  font-size: 1.8em;
+  margin: 0;
+}
+.calendar .year tr:first-child td:first-child,
+.calendar .decade tr:first-child td:first-child,
+.calendar .century tr:first-child td:first-child {
+  text-align: left;
+  padding-left: 3rem;
+}
+.calendar .year .selected,
+.calendar .decade .selected,
+.calendar .century .selected {
+  font-size: 1.3em;
+  height: 3.45em;
+  width: 6.5em;
+}
+html body,
+html body #hoofd {
+  height: auto !important;
+  position: relative;
+  margin: 0 auto;
+}
+html body #hoofd > .structure {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+html body:not([data-responsive]):not(.mobile):not(.tablet) #hoofd > .element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 150px;
+}
+html body > div,
+html body > div .grecaptcha-badge {
+  z-index: 1;
+}
+html body #hoofd > .element.menu {
+  z-index: 1000;
+}
+.element.text {
+  z-index: 200;
+}
+#website_footer {
+  display: inline-block;
+  position: absolute;
+  top: auto;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 999;
+}
+#copyright a {
+  display: inline-block;
+}
+#copyright .logo_triplepro {
+  margin-right: 1.1em;
+}
+#copyright .logo_triplepro svg {
+  height: 1.75em;
+  width: 9.5em;
+}
+#copyright .logo_regeltante svg {
+  height: 1.75em;
+  width: 12.65em;
+}
+#copyright .logo_triplepro img {
+  height: 30px;
+}
+#copyright:hover {
+  opacity: 0.8;
+}
+@media (max-width: 1365px) {
+  #website_footer {
+    position: relative;
+    bottom: -1rem;
+    left: 1rem;
+    right: auto;
+  }
+}
+html body .website_link a {
+  font-size: 1.25em;
+  letter-spacing: 0.1em;
+}
+.readmore {
+  overflow: hidden;
+  position: relative;
+  height: 8em;
+  transition: height 0.65s;
+}
+.readmore + .toggle {
+  text-align: right;
+  display: block;
+  width: 100%;
+  padding: 0.5em 0;
+  cursor: pointer;
+}
+@media (max-width: 85em) {
+  table.responsive {
+    width: 100%;
+  }
+  table.responsive tbody {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(auto-fill, minmax(15em, 1fr));
+  }
+  table.responsive tr:first-child {
+    display: none;
+  }
+  table.responsive td {
+    display: block;
+  }
+  table.responsive td::before {
+    content: attr(data-label);
+    color: hsl(from currentColor h s l / 50%);
+    font-size: 0.65em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    display: block;
+    margin: 0.5em 0 0.7em;
+  }
+}
+.youtube-iframe {
+  width: 100%;
+  height: 18em;
+  max-width: 100%;
+}
+@media (min-width: 1365px) {
+  .youtube-iframe {
+    width: 35em;
+    height: 18em;
+  }
+}
+@media (min-width: 1365px) {
+  .hide-on-desktop {
+    display: none;
+  }
+}
+@media (min-width: 769px) and (max-width: 1364px) {
+  .hide-on-tablet {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none;
+  }
+}
+@media (max-width: 400px) {
+  .hide-on-small-mobile {
+    display: none;
+  }
+}
+.luna-column,
+.luna-column-3 {
+  display: flex;
+  flex-flow: row wrap;
+}
+.luna-column > * {
+  flex: 1 1 45%;
+  min-width: 250px;
+}
+.luna-column-3 > * {
+  flex: 1 1 30%;
+  min-width: 250px;
+}
+.luna-center {
+  height: 10em;
+  margin: auto;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 200;
+}
+.luna-vertical-center:before {
+  content: "";
+  display: inline-block;
+  height: 100%;
+  margin-right: -0.25em;
+  vertical-align: middle;
+}
+a.button {
+  font-size: 1em;
+  color: #fff;
+  text-align: center;
+  background-color: #eb640a;
+  border-radius: 0.4em;
+  display: inline-block;
+  width: 12.5em;
+  padding: 0.25em 1em;
+}
+a.button:hover {
+  background-color: transparent;
+}
+:focus,
+:focus-visible,
+input[type="radio"]:focus-visible + label,
+input[type="checkbox"]:focus-visible + label {
+  outline: 0.2em dashed darkorange;
+}
+:focus:not(:focus-visible) {
+  outline: 0;
+}
+.luna-scrollbar-track {
+  position: absolute;
+  bottom: 0;
+  width: 100vw;
+  height: 0.5em;
+  background-color: #5d6168;
+}
+.luna-scrollbar-track .luna-scrollbar-thumb {
+  width: 1em;
+  height: inherit;
+  background-color: #d7d7d7;
+}
+.luna-ghost {
+  font-size: 8em;
+  line-height: 0.8;
+  position: absolute;
+  z-index: -1;
+}
+.luna-left {
+  right: auto;
+  left: 0;
+}
+.luna-right {
+  right: 0;
+  left: auto;
+}
+.luna-top {
+  top: 0;
+  bottom: auto;
+}
+.luna-bottom {
+  top: auto;
+  bottom: 0;
+}
+.luna-light {
+  color: hsla(0, 0%, 100%, 0.1);
+}
+.luna-dark {
+  color: hsla(0, 0%, 0%, 0.1);
+}
+.element.text > img {
+  max-width: 100%;
+}
+.mouseover {
+  display: grid;
+  grid-template-areas: "mouseover_image";
+  z-index: 1;
+}
+.mouseover > * {
+  grid-area: mouseover_image;
+  position: relative;
+  max-width: 100%;
+}
+.mouseover :last-child,
+.mouseover:hover :first-child {
+  transition: opacity 1s;
+  opacity: 0;
+  z-index: 1;
+}
+.mouseover :first-child,
+.mouseover:hover :last-child {
+  transition: opacity 0.5s;
+  opacity: 1;
+  z-index: 2;
+}
+a.figure img {
+  display: block;
+}
+.slideshow > *,
+.slideshow [class=""]:first-child {
+  position: relative;
+  opacity: 0;
+  z-index: 1;
+  transition: opacity 2s;
+}
+.slideshow > .active,
+.slideshow > :first-child {
+  opacity: 1;
+  z-index: 2;
+  transition: opacity 6s;
+}
+.slideshow {
+  display: grid;
+  grid-template-areas: "slideshow_image";
+}
+.slideshow > * {
+  grid-area: slideshow_image;
+  max-width: 100%;
+}
+.slider {
+  position: relative;
+  z-index: 1;
+}
+.slider .navigation {
+  font-size: 1em;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0 auto;
+  min-width: 20em;
+  padding: 1em;
+  background-image: linear-gradient(0, hsl(0 0 20% / 30%) 0, transparent 100%);
+  z-index: 30;
+}
+.slider .navigation {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fit, 2.5em);
+  grid-auto-flow: row;
+  justify-content: center;
+}
+.slider .navigation .stop {
+  display: none;
+}
+.slider .navigation .navigator {
+  color: hsl(60 20% 95%);
+  position: relative;
+  display: inline-block;
+  height: 1em;
+  width: 100%;
+  margin-right: 0.5em;
+  user-select: none;
+  cursor: pointer;
+  border-radius: 0.1em;
+  overflow: hidden;
+  z-index: 2;
+}
+.slideshow ~ .navigation .navigator:before,
+.slideshow ~ .navigation .navigator:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0.25em;
+  margin: auto;
+}
+.slideshow ~ .navigation .navigator:before {
+  width: 100%;
+}
+.slideshow ~ .navigation .navigator:after,
+.slideshow ~ .navigation .stop.active ~ .navigator:after,
+.slideshow ~ .navigation .navigator.active ~ .navigator:hover:after {
+  width: 100%;
+  background-color: currentColor;
+}
+.slideshow ~ .navigation .navigator.active:before,
+.slideshow ~ .navigation .navigator.active ~ .navigator:after {
+  background-color: hsl(0 0 50%);
+}
+.slideshow ~ .navigation .stop:not(.active) ~ .navigator.active:after,
+.slideshow[data-speed="1"] ~ .navigation .stop:not(.active) ~ .navigator.active:after {
+  animation: 12s fill-bar linear forwards;
+}
+.slideshow[data-speed="2"] ~ .navigation .stop:not(.active) ~ .navigator.active:after {
+  animation: 8s fill-bar linear forwards;
+}
+.slideshow[data-speed="3"] ~ .navigation .stop:not(.active) ~ .navigator.active:after {
+  animation: 4s fill-bar linear forwards;
+}
+.slideshow[data-speed="4"] ~ .navigation .stop:not(.active) ~ .navigator.active:after {
+  animation: 2s fill-bar linear forwards;
+}
+.slideshow[data-speed="5"] ~ .navigation .stop:not(.active) ~ .navigator.active:after {
+  animation: 1s fill-bar linear forwards;
+}
+@keyframes fill-bar {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+#shadow {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 2147483640;
+}
+#lightbox {
+  font-size: 18px;
+  width: 0;
+  height: 0;
+  margin: auto;
+  display: block;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 1em;
+  border: 0.3em solid hsla(0, 0%, 60%, 0.7);
+  background-color: hsl(0, 0%, 85%);
+  overflow: hidden;
+  z-index: 2147483641;
+}
+html body:not(.tablet) #lightbox.opened {
+  width: 85vw;
+  height: 85vh;
+  transition: 0.5s;
+}
+html body.tablet #lightbox.opened {
+  width: 90vw;
+  height: 85vh;
+}
+#lightbox main {
+  display: block;
+  width: 100%;
+  height: calc(100% - 3em);
+  overflow: hidden;
+}
+#lightbox footer {
+  display: block;
+  width: 100%;
+  height: 3em;
+  overflow: hidden;
+  position: relative;
+}
+#lightbox footer .close {
+  display: block;
+  font-size: 1.75em;
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.3),
+    0 -1px 0 rgba(0, 0, 0, 0.7);
+  color: hsl(0, 0%, 70%);
+  position: absolute;
+  right: 1em;
+  top: 0.4em;
+  cursor: pointer;
+}
+#lightbox footer .close:hover {
+  color: hsl(0, 0%, 60%);
+}
+html body:not(.tablet) #lightbox.images.opened {
+  height: 75vh;
+  background-color: hsl(0, 0%, 10%);
+  padding-bottom: 3em;
+}
+#lightbox.images {
+  user-select: none;
+}
+#lightbox.images main {
+  height: 100%;
+}
+#lightbox.images footer {
+  position: absolute;
+  bottom: 0;
+}
+#lightbox.images footer .title {
+  color: hsl(0, 0%, 60%);
+  font-size: 1em;
+  width: calc(100% - 4em);
+  height: 2em;
+  padding-left: 1em;
+  position: absolute;
+  left: 0;
+}
+#lightbox.images section {
+  height: 100%;
+}
+#lightbox.images .main {
+  position: relative;
+  overflow: hidden;
+  height: calc(100% - 4em);
+}
+#lightbox.images .main img {
+  max-width: 100%;
+  max-height: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 4%;
+  box-shadow: 0.05em 0.05em 0.2em rgba(0, 0, 0, 0.4);
+}
+#lightbox.images .main[data-navigation]:before {
+  color: hsl(0, 0%, 70%);
+  font: normal normal normal 20px/1 FontAwesome;
+  text-rendering: auto;
+  position: absolute;
+  width: 25%;
+  height: 100%;
+  padding-top: 3em;
+  cursor: pointer;
+}
+#lightbox.images .main[data-navigation="left"]:before {
+  content: "\f053";
+  text-align: left;
+  left: 0;
+  padding-left: 1em;
+}
+#lightbox.images .main[data-navigation="right"]:before {
+  content: "\f054";
+  text-align: right;
+  right: 0;
+  padding-right: 1em;
+}
+#lightbox.images .visible {
+  height: 4em;
+  min-width: 20em;
+  max-width: 40%;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+#lightbox.images .visible figure {
+  width: auto;
+  height: inherit;
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+#lightbox.images .visible figure.animate {
+  transition: 0.7s;
+}
+#lightbox.images .visible figure img {
+  max-height: 90%;
+  height: inherit;
+  margin-right: 0.15em;
+  display: inline-block;
+  box-shadow: 0.05em 0.05em 0.2em rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+#lightbox.images .visible figure img:hover {
+  opacity: 0.85;
+}
+html body[data-responsive] #hoofd {
+  width: auto !important;
+}
+html body[data-responsive] #hoofd > .element {
+  box-sizing: border-box;
+  left: 0 !important;
+}
+html body[data-responsive="flex"] #hoofd > .element {
+  min-width: 285px;
+}
+html body[data-responsive] #hoofd > .text,
+html body[data-responsive] #hoofd > .image {
+  position: relative !important;
+  top: auto !important;
+  height: auto !important;
+}
+html body[data-responsive] #hoofd > .text {
+  padding: 0 1em;
+}
+html body[data-responsive] #hoofd > .menu {
+  position: sticky !important;
+  top: 0;
+}
+[data-responsive] .element img {
+  max-width: 100%;
+}
+html body[data-responsive] #hoofd .interface {
+  top: 1em;
+}
+html body.website[data-responsive] #hoofd > .element,
+html body.template[data-responsive] #hoofd > .element {
+  min-height: 2rem;
+}
+html body[data-responsive="flex"] #hoofd {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+html body[data-responsive="flex"] #hoofd > .element {
+  flex: 12 12 99%;
+}
+html body[data-responsive="grid"] #hoofd {
+  display: grid;
+}
+html body[data-responsive="grid"] #hoofd > .element {
+  width: 100%;
+}
+.module.sitemap * {
+  box-sizing: border-box;
+}
+.module.sitemap ul,
+.module.sitemap li {
+  list-style-image: none !important;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.module.sitemap {
+  height: 40em;
+}
+.module.sitemap > ul {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.module.sitemap {
+  height: auto;
+}
+.module.sitemap li {
+  min-width: 10em;
+  margin-top: 0.5em;
+  margin-right: 0.2em;
+}
+.module.sitemap a {
+  text-decoration: none;
+  white-space: nowrap;
+  line-height: 1.5;
+  padding: 0 0.2em;
+  display: block;
+}
+.module.sitemap > ul > li > a {
+  font-size: 1.25em;
+}
+.module.sitemap ul ul {
+  margin-left: 0.5em;
+}
+html body #hoofd {
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  text-align: left;
+  width: 960px;
+}
+html body #hoofd #contactbalk {
+  background-color: #ffffff;
+}
+html body #hoofd #logo {
+  background-color: #ffffff;
+}
+html body #hoofd #hoofdmenu {
+  background-color: #ffffff;
+}
+html body #hoofd #ervaringen {
+  background-color: #ec6625;
+}
+html body #hoofd #aanmelden form {
+  max-width: 50em;
+}
+html body #hoofd #aanmelden form input[type="submit"] {
+  background-image: linear-gradient(180deg, #cb559a 5%, #a32d72);
+}
+html body #hoofd #aanmelden form input[type="submit"]:hover {
+  background-image: linear-gradient(180deg, #b74186 5%, #8f195e);
+}
+html body #hoofd #aanmelden form input {
+  background-color: #ffffff;
+  height: 3em;
+}
+html body #hoofd #inhoud form input[type="submit"] {
+  background-image: linear-gradient(180deg, #cb559a 5%, #a32d72);
+}
+html body #hoofd #inhoud form input[type="submit"]:hover {
+  background-image: linear-gradient(180deg, #b74186 5%, #8f195e);
+}
